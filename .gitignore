@@ -1,0 +1,17 @@
+# the game's own data and anything derived from it never goes in the repo
+*.sfc
+*.smc
+*.srm
+gen/
+build/
+umk3.exe
+SDL2.dll
+settings.ini
+umk3.log
+installer/Output/
+res/dk_native.png
+__pycache__/
+*.bmp
+*.wav
+graphify-out/
+res/umk3_native.png

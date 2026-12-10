@@ -1,0 +1,12 @@
+gen/
+build/
+coverage/
+third_party/
+docs/
+res/
+*.sfc
+*.smc
+*.srm
+*.exe
+*.dll
+*.bin

@@ -1,0 +1,37 @@
+#include <windows.h>
+#include "resource.h"
+
+IDI_APP ICON "umk3.ico"
+
+IDD_HOST DIALOGEX 0, 0, 260, 150
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Multiplayer - Host a game"
+FONT 9, "Segoe UI"
+BEGIN
+  LTEXT "You are player 1. Your partner joins as player 2 (the game's own 2-player Team mode).", -1, 10, 8, 240, 18
+  LTEXT "Your address (give it to your partner):", -1, 10, 30, 240, 10
+  EDITTEXT IDC_ADDR, 10, 42, 180, 13, ES_AUTOHSCROLL | WS_TABSTOP
+  PUSHBUTTON "Copy", IDC_COPY, 196, 41, 54, 15
+  LTEXT "", IDC_NOTE, 10, 60, 240, 20
+  LTEXT "Port:", -1, 10, 88, 100, 10
+  EDITTEXT IDC_PORT, 120, 86, 60, 13, ES_NUMBER | WS_TABSTOP
+  LTEXT "Input delay (frames):", -1, 10, 106, 100, 10
+  EDITTEXT IDC_DELAY, 120, 104, 60, 13, ES_NUMBER | WS_TABSTOP
+  DEFPUSHBUTTON "Host", IDOK, 140, 128, 54, 15
+  PUSHBUTTON "Cancel", IDCANCEL, 198, 128, 54, 15
+END
+
+IDD_JOIN DIALOGEX 0, 0, 260, 168
+STYLE DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Multiplayer - Join a game"
+FONT 9, "Segoe UI"
+BEGIN
+  LTEXT "Games found on your network and Radmin VPN:", IDC_FOUND, 10, 8, 240, 10
+  LISTBOX IDC_LIST, 10, 20, 240, 64, LBS_NOTIFY | WS_VSCROLL | WS_BORDER | WS_TABSTOP
+  LTEXT "Host address (filled in when a game is found, you can type another):", -1, 10, 90, 240, 10
+  EDITTEXT IDC_ADDR, 10, 102, 240, 13, ES_AUTOHSCROLL | WS_TABSTOP
+  LTEXT "Port:", -1, 10, 124, 100, 10
+  EDITTEXT IDC_PORT, 120, 122, 60, 13, ES_NUMBER | WS_TABSTOP
+  DEFPUSHBUTTON "Join", IDOK, 140, 146, 54, 15
+  PUSHBUTTON "Cancel", IDCANCEL, 198, 146, 54, 15
+END
